@@ -19,6 +19,7 @@
 17. Arreglar botón en el mapa
 18. Arreglar casillero fuera de lugar en el inventario
 19. Arreglar el error "No userId cookie found"
+20. Arreglar configuración de teclas ------- DONE
 
 
 
