@@ -5,15 +5,20 @@
 3. Arreglar el botón para asignar los macros
 4. Arreglar el consumo y equipamiento de items(las pociones parecen funcionar correctamente)
 5. Arreglar bug que hace que se reemplacen los items que compras por algunos que están en el inventario del personaje
-5. Evitar poder atacarse en ciudades y a los npcs de las ciudades
-6. Evitar que la barra de hechizos se desplace al caminar
-7. Arreglar la interfaz de creación de personaje y mostrar un aviso que el personaje se creó correctamente
-8. El banquero no abre su respectiva interfaz al hacerle click
-9. Arreglar los sonidos y la música
-10. Arreglar que al querer ingresar con un personaje abra el formulario para crear uno
-11. Algunos items no permite comprarlos.
-12. Arreglar los iconos de los hechizos y el bug que hace que se reemplacen cuando compras nuevos
-13. Arreglar que se puedan tirar objetos al suelo
+6. Evitar poder atacarse en ciudades y a los npcs de las ciudades
+7. Evitar que la barra de hechizos se desplace al caminar
+8. Arreglar la interfaz de creación de personaje y mostrar un aviso que el personaje se creó correctamente
+9. El banquero no abre su respectiva interfaz al hacerle click
+10. Arreglar los sonidos y la música
+11. Arreglar que al querer ingresar con un personaje abra el formulario para crear uno
+12. Algunos items no permite comprarlos
+13. Arreglar los iconos de los hechizos y el bug que hace que se reemplacen cuando compras nuevos
+14. Arreglar que se puedan tirar objetos al suelo
+15. Arreglar bug que hace que los npc siempre fallen
+16. Arreglar bug que al crear un personaje tenga el inventario vacío
+17. Arreglar botón en el mapa
+18. Arreglar casillero fuera de lugar en el inventario
+19. Arreglar el error "No userId cookie found"
 
 
 
