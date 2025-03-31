@@ -2,7 +2,7 @@
 
 1. Arreglar atributos de personajes **------- DONE**
 2. Agregar comando para salir del juego
-3. Arreglar el botón para asignar los macros
+3. Arreglar el botón para asignar los macros **------- DONE**
 4. Arreglar el consumo y equipamiento de items(las pociones parecen funcionar correctamente)
 5. Arreglar bug que hace que se reemplacen los items que compras por algunos que están en el inventario del personaje
 6. Evitar poder atacarse en ciudades y a los npcs de las ciudades
