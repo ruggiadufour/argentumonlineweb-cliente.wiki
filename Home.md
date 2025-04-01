@@ -21,7 +21,7 @@
 19. Arreglar el error "No userId cookie found"
 20. Arreglar configuración de teclas **------- DONE**
 21. Arreglar el hecho de que se pueda seguir jugando aunque te hayas desconectado de la cuenta mediante url /play
-22. Arreglar el bug que hace que no puedas cambiar de mapa navegando entre mares
+22. Arreglar el bug que hace que no puedas cambiar de mapa navegando entre mares cuando vas por las esquinas
 
 
 
